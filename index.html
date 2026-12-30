@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your Site — landing page</title>
+<meta name="description" content="A fast, dependency-free landing page you can host on GitHub Pages.">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/landing.css">
+<script src="js/reveal.js" defer></script>
+</head>
+<body>
+
+<div class="container">
+
+  <header class="nav">
+    <div class="brand"><span class="dot"></span> Your Site</div>
+    <nav>
+      <a href="#features">Features</a>
+      <a href="#showcase">Showcase</a>
+      <a href="#pricing">Pricing</a>
+      <a href="calculator.html">Calculator</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>A clean starting point for your own site.</h1>
+    <p class="lead">
+      Plain HTML, CSS and JavaScript — no build step, no dependencies, no framework.
+      Drop it on GitHub Pages and it is live in under a minute.
+    </p>
+    <div class="btn-row">
+      <a class="btn primary" href="#pricing">See pricing</a>
+      <a class="btn" href="#features">See features</a>
+    </div>
+
+    <ul class="stats">
+      <li><span class="num">0</span><span class="label">Build steps</span></li>
+      <li><span class="num">3</span><span class="label">Files to edit</span></li>
+      <li><span class="num">100%</span><span class="label">Static &amp; fast</span></li>
+      <li><span class="num">0</span><span class="label">Dependencies</span></li>
+    </ul>
+  </section>
+
+  <section id="features">
+    <div class="section-head reveal">
+      <h2>What you get</h2>
+      <p>Everything is a plain file you can read and change. Nothing is generated for you.</p>
+    </div>
+    <div class="grid">
+      <article class="card reveal">
+        <span class="tag">Structure</span>
+        <h3>Semantic markup</h3>
+        <p>Header, sections, articles and footer — readable by browsers, search engines and screen readers.</p>
+      </article>
+      <article class="card reveal">
+        <span class="tag">Style</span>
+        <h3>Design tokens</h3>
+        <p>Colours and spacing live as CSS variables at the top of style.css. Change one value, the whole site follows.</p>
+      </article>
+      <article class="card reveal">
+        <span class="tag">Layout</span>
+        <h3>Responsive grid</h3>
+        <p>Cards reflow automatically from one column on a phone to several on a wide screen.</p>
+      </article>
+      <article class="card reveal">
+        <span class="tag">Motion</span>
+        <h3>Respectful animation</h3>
+        <p>Sections fade in on scroll, and the animation switches off entirely for reduced-motion users.</p>
+      </article>
+      <article class="card reveal">
+        <span class="tag">Access</span>
+        <h3>Keyboard friendly</h3>
+        <p>Every link and button has a visible focus ring, and interactive controls are labelled.</p>
+      </article>
+      <article class="card reveal">
+        <span class="tag">Hosting</span>
+        <h3>Deploy anywhere</h3>
+        <p>Upload the folder and it works on GitHub Pages, Netlify, Cloudflare Pages or any static host.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="showcase">
+    <div class="section-head reveal">
+      <h2>Mixed tile sizes</h2>
+      <p>The grid mixes wide and tall tiles instead of forcing everything into equal boxes.</p>
+    </div>
+    <div class="tile-grid">
+      <article class="tile wide reveal">
+        <div>
+          <span class="tag">Wide</span>
+          <h3>Spans two columns</h3>
+          <p>Useful for a headline feature that deserves more room than its neighbours.</p>
+        </div>
+      </article>
+      <article class="tile tall reveal">
+        <div>
+          <span class="tag">Tall</span>
+          <h3>Spans two rows</h3>
+          <p>Good for a card with a longer description or an image.</p>
+        </div>
+      </article>
+      <article class="tile reveal">
+        <div>
+          <span class="tag">Standard</span>
+          <h3>One cell</h3>
+          <p>The default tile, sized by the grid.</p>
+        </div>
+      </article>
+      <article class="tile reveal">
+        <div>
+          <span class="tag">Standard</span>
+          <h3>One cell</h3>
+          <p>Spans collapse to a single column on narrow screens.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="pricing">
+    <div class="section-head reveal">
+      <h2>Pricing</h2>
+      <p>Three tiers, all static. Swap the numbers for your own plans.</p>
+    </div>
+    <div class="tiers">
+      <article class="tier reveal">
+        <div class="plan">Starter</div>
+        <p class="price">$0<small> / month</small></p>
+        <ul>
+          <li>One page</li>
+          <li>GitHub Pages hosting</li>
+          <li>No build step</li>
+        </ul>
+        <a class="btn" href="#cta">Choose Starter</a>
+      </article>
+      <article class="tier featured reveal">
+        <div class="plan">Pro</div>
+        <p class="price">$9<small> / month</small></p>
+        <ul>
+          <li>Unlimited pages</li>
+          <li>Custom domain</li>
+          <li>Deploy previews</li>
+        </ul>
+        <a class="btn primary" href="#cta">Choose Pro</a>
+      </article>
+      <article class="tier reveal">
+        <div class="plan">Team</div>
+        <p class="price">$29<small> / month</small></p>
+        <ul>
+          <li>Everything in Pro</li>
+          <li>Shared components</li>
+          <li>Priority support</li>
+        </ul>
+        <a class="btn" href="#cta">Choose Team</a>
+      </article>
+    </div>
+  </section>
+
+  <section id="cta">
+    <div class="callout reveal">
+      <p>Next step</p>
+      <h2 style="margin:0 0 6px">Ship it</h2>
+      <p>
+        Create a repository, upload the contents of this folder, then enable Pages
+        under Settings. Your site is served from the root URL.
+      </p>
+      <div class="chips">
+        <span class="chip">index.html</span>
+        <span class="chip">calculator.html</span>
+        <span class="chip">css/</span>
+        <span class="chip">js/</span>
+      </div>
+      <div class="btn-row">
+        <a class="btn primary" href="calculator.html">Open the calculator</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <span class="footer-note">Built with plain HTML, CSS and JavaScript.</span>
+  </footer>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scientific Calculator</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/calculator.css">
+<script src="js/calculator.js" defer></script>
+</head>
+<body class="calc-page">
+
+<div class="container">
+  <header class="nav">
+    <div class="brand"><span class="dot"></span> Your Site</div>
+    <nav>
+      <a href="index.html">&larr; Back to home</a>
+    </nav>
+  </header>
+</div>
+
+<main class="calc-main">
+
+  <div class="calculator">
+    <div class="mode-row">
+      <button id="degBtn" aria-pressed="true">DEG</button>
+      <button id="radBtn" aria-pressed="false">RAD</button>
+      <button class="clear" data-action="clear-all" aria-label="clear all">AC</button>
+      <span class="angle-label" id="angleLabel">Angles in degrees</span>
+    </div>
+
+    <div class="display">
+      <div class="expression" id="expression">&nbsp;</div>
+      <div class="result" id="result">0</div>
+    </div>
+
+    <div class="keys" id="keys">
+      <button class="fn" data-insert="sin(" aria-label="sine">sin</button>
+      <button class="fn" data-insert="cos(" aria-label="cosine">cos</button>
+      <button class="fn" data-insert="tan(" aria-label="tangent">tan</button>
+      <button class="fn" data-insert="asin(" aria-label="arcsine">sin&#8315;&#185;</button>
+      <button class="fn" data-insert="acos(" aria-label="arccosine">cos&#8315;&#185;</button>
+
+      <button class="fn" data-insert="atan(" aria-label="arctangent">tan&#8315;&#185;</button>
+      <button class="fn" data-insert="log(" aria-label="log base 10">log</button>
+      <button class="fn" data-insert="ln(" aria-label="natural log">ln</button>
+      <button class="fn" data-insert="sqrt(" aria-label="square root">&#8730;</button>
+      <button class="fn" data-insert="cbrt(" aria-label="cube root">&#8731;</button>
+
+      <button class="fn" data-insert="^" aria-label="power">x&#693;</button>
+      <button class="fn" data-insert="exp(" aria-label="e to the x">e&#751;</button>
+      <button class="fn" data-insert="10^" aria-label="ten to the x">10&#751;</button>
+      <button class="fn" data-insert="!" aria-label="factorial">n!</button>
+      <button class="fn" data-insert="abs(" aria-label="absolute value">|x|</button>
+
+      <button class="fn op" data-action="backspace" aria-label="backspace">&#9003;</button>
+      <button class="fn op" data-insert="%" aria-label="percent">%</button>
+      <button class="fn op" data-insert="/" aria-label="divide">&#247;</button>
+      <button class="fn op" data-insert="*" aria-label="multiply">&#215;</button>
+      <button class="fn op" data-insert="-" aria-label="minus">&#8722;</button>
+
+      <button class="digit" data-insert="7">7</button>
+      <button class="digit" data-insert="8">8</button>
+      <button class="digit" data-insert="9">9</button>
+      <button class="fn" data-insert="(" aria-label="open bracket">(</button>
+      <button class="fn" data-insert=")" aria-label="close bracket">)</button>
+
+      <button class="digit" data-insert="4">4</button>
+      <button class="digit" data-insert="5">5</button>
+      <button class="digit" data-insert="6">6</button>
+      <button class="fn op" data-insert="+">+</button>
+      <button class="equals" data-action="equals" aria-label="equals">=</button>
+
+      <button class="digit" data-insert="1">1</button>
+      <button class="digit" data-insert="2">2</button>
+      <button class="digit" data-insert="3">3</button>
+      <button class="digit" data-insert="0">0</button>
+      <button class="fn" data-action="ans" aria-label="last answer">ANS</button>
+
+      <button class="digit" data-insert=".">.</button>
+      <button class="fn" data-action="negate" aria-label="negate">+/&#8722;</button>
+      <button class="fn" data-insert="pi" aria-label="pi">&#960;</button>
+      <button class="fn" data-insert="e" aria-label="Euler's number">e</button>
+    </div>
+
+    <p class="hint">
+      Keyboard works: digits, <kbd>+ &#8722; &#215; &#247;</kbd>, <kbd>^</kbd>, <kbd>(</kbd> <kbd>)</kbd>,
+      <kbd>Enter</kbd> for equals, <kbd>Esc</kbd> to clear, <kbd>Backspace</kbd> to delete.
+      <kbd>D</kbd> toggles degrees/radians.
+    </p>
+  </div>
+
+</main>
+
+</body>
+</html>

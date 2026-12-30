@@ -1,0 +1,211 @@
+/* Landing page only: hero, stats, feature grid, callout. */
+
+.hero {
+  padding: 72px 0 56px;
+  border-bottom: 1px solid var(--line);
+}
+
+.hero h1 {
+  font-size: clamp(2rem, 5vw, 3.4rem);
+  line-height: 1.1;
+  margin: 0 0 16px;
+  letter-spacing: -.5px;
+}
+
+.hero p.lead {
+  color: var(--muted);
+  font-size: 1.08rem;
+  max-width: 56ch;
+  margin: 0;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 14px;
+  margin: 40px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.stats li {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 16px 18px;
+}
+
+.stats .num {
+  font-size: 1.6rem;
+  font-weight: 700;
+  display: block;
+}
+
+.stats .label {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+section { padding: 56px 0; }
+
+.section-head { max-width: 60ch; margin-bottom: 28px; }
+
+.section-head h2 {
+  margin: 0 0 8px;
+  font-size: clamp(1.4rem, 3vw, 2rem);
+}
+
+.section-head p { color: var(--muted); margin: 0; }
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 16px;
+}
+
+.card {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 20px;
+}
+
+.card h3 { margin: 0 0 8px; font-size: 1.02rem; }
+.card p { margin: 0; color: var(--muted); font-size: 14px; }
+
+.card .tag {
+  display: inline-block;
+  font-size: 11px;
+  letter-spacing: .6px;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 10px;
+}
+
+.callout {
+  background: linear-gradient(135deg, rgba(79,140,255,.12), rgba(124,92,255,.12));
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 28px;
+}
+
+.callout p { color: var(--muted); margin: 0 0 4px; }
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 14px;
+}
+
+.chip {
+  font-size: 12px;
+  color: var(--muted);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 5px 11px;
+}
+
+.footer-note { color: var(--muted); font-size: 13px; }
+/* Showcase: tiles of mixed size. Each tile spans two columns on wide screens
+   and collapses to one column on narrow ones, so nothing overflows. */
+
+.tile-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+}
+
+.tile {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 22px;
+  min-height: 130px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.tile h3 { margin: 0 0 6px; font-size: 1.02rem; }
+.tile p { margin: 0; color: var(--muted); font-size: 14px; }
+
+.tile .tag {
+  display: inline-block;
+  font-size: 11px;
+  letter-spacing: .6px;
+  text-transform: uppercase;
+  color: var(--accent-2);
+  margin-bottom: 10px;
+}
+
+/* Span rules only apply once there are at least two columns to span into. */
+@media (min-width: 720px) {
+  .tile.wide { grid-column: span 2; }
+  .tile.tall { grid-row: span 2; }
+}
+
+/* Pricing: three tiers, middle one highlighted. */
+
+.tiers {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+.tier {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+}
+
+.tier .plan {
+  font-size: 12px;
+  letter-spacing: .6px;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 10px;
+}
+
+.tier .price {
+  font-size: 1.9rem;
+  font-weight: 700;
+  margin: 0 0 4px;
+}
+
+.tier .price small {
+  font-size: 13px;
+  font-weight: 400;
+  color: var(--muted);
+}
+
+.tier ul {
+  margin: 16px 0 20px;
+  padding: 0;
+  list-style: none;
+  font-size: 14px;
+  color: var(--muted);
+  flex: 1;
+}
+
+.tier li {
+  padding: 6px 0 6px 20px;
+  position: relative;
+}
+
+.tier li::before {
+  content: "\2713";
+  position: absolute;
+  left: 0;
+  color: var(--accent);
+}
+
+.tier.featured {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 1px var(--accent) inset;
+}
+
+.tier.featured .plan { color: var(--accent); }
